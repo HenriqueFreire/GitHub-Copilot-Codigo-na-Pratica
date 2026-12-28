@@ -4,11 +4,11 @@ Anotações, exercícios e projetos do bootcamp **GitHub Copilot - Código na Pr
 
 ## Estrutura do Bootcamp
 
-1. **Primeiros Passos com o GitHub Copilot: Um Guia Essencial** (3/4 concluídas — falta a *Live de Lançamento*)
+1. **Primeiros Passos com o GitHub Copilot: Um Guia Essencial** (4/4 concluídas)
    - Aprimorando seu Desenvolvimento com o GitHub Copilot
    - O que é o GitHub Copilot?
    - GitHub Copilot: Primeiros Passos e Configuração do Ambiente
-   - Live de Lançamento: Adotando o GitHub Copilot e o Novo Fluxo de Trabalho *(pendente)*
+   - Live de Lançamento: Adotando o GitHub Copilot e o Novo Fluxo de Trabalho
 2. **Domine a Engenharia de Prompt com o GitHub Copilot** (4/4 concluídas)
    - Prompt Engineering Aplicado a GitHub Copilot
    - Trabalhando com Copilot Chat
